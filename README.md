@@ -19,6 +19,9 @@ A collection of C programs created to practice programming fundamentals, improve
 
 ## 🧱 Data Structures (DSA)
 
+* Array
+  * Traversal, Insertion, Deletion
+  * 2D Arrays (Matrix operations)
 * Linked List
   * Singly Linked List (insertion, deletion, traversal, searching, reversal)
   * Doubly Linked List
@@ -32,6 +35,15 @@ A collection of C programs created to practice programming fundamentals, improve
   * Circular Queue
   * Implementation using Linked List
   * Enqueue, Dequeue, Front operations
+* Searching
+  * Linear Search
+  * Binary Search
+* Sorting
+  * Bubble Sort
+  * Selection Sort
+  * Insertion Sort
+  * Merge Sort
+  * Quick Sort
 
 ## 🛠️ Language & Tools
 
